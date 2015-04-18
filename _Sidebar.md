@@ -7,5 +7,6 @@
  4. [Controller を実装する](https://github.com/brightgenerous/scala-play-sample/wiki/2.4-Controller-%E3%82%92%E5%AE%9F%E8%A3%85%E3%81%99%E3%82%8B)
  5. [Routes を切り替える](https://github.com/brightgenerous/scala-play-sample/wiki/2.5-Routes-%E3%82%92%E5%88%87%E3%82%8A%E6%9B%BF%E3%81%88%E3%82%8B)
  6. [Cache を使う](https://github.com/brightgenerous/scala-play-sample/wiki/2.6-Cache-%E3%82%92%E4%BD%BF%E3%81%86)
+ 7.[Docker で実行する](https://github.com/brightgenerous/scala-play-sample/wiki/2.7-Docker-%E3%81%A7%E5%AE%9F%E8%A1%8C%E3%81%99%E3%82%8B)
 
 [サイドバーを編集](https://github.com/brightgenerous/scala-play-sample/wiki/_Sidebar/_edit)
